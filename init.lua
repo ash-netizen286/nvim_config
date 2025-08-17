@@ -1,0 +1,11 @@
+require('core.setting')
+require('core.plugins')
+require('core.mapping')
+
+require('plugins.transparent')
+require('plugins.color')
+require('plugins.cmp')
+require('plugins.neotree')
+require('plugins.ale')
+require('plugins.treesitter')
+require('plugins.lsp')
